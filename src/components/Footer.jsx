@@ -54,7 +54,7 @@ export default function Footer() {
           <h5 className="text-on-surface font-bold mb-6">Support</h5>
           <ul className="space-y-4">
             <li><a className="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block" href="#">Contact Support</a></li>
-            <li><a className="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block" href="#">Privacy Policy</a></li>
+            <li><a className="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block" href="/privacy">Privacy Policy</a></li>
             <li><a className="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block" href="#">Terms of Service</a></li>
             <li><a className="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block" href="/faqs">FAQs</a></li>
           </ul>

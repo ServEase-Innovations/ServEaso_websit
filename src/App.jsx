@@ -9,6 +9,7 @@ const Cities = lazy(() => import("./pages/Cities.jsx"));
 const HowItWorks = lazy(() => import("./pages/HowItWorks.jsx"));
 const FAQs = lazy(() => import("./pages/FAQs.jsx"));
 const BookingApp = lazy(() => import("./pages/BookingApp.jsx"));
+const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy.jsx"));
 
 export default function App() {
   const location = useLocation();
@@ -32,6 +33,7 @@ export default function App() {
             <Route path="/how-it-works" element={<HowItWorks />} />
             <Route path="/faqs" element={<FAQs />} />
             <Route path="/book" element={<BookingApp />} />
+            <Route path="/privacy" element={<PrivacyPolicy />} />
           </Routes>
         </Suspense>
       </main>
